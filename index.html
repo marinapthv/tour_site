@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Quicksand" rel="stylesheet">
+    <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.6.0/css/font-awesome.min.css">
+
+    <title>Путешествуй просто</title>
+</head>
+<body>
+    <!-- шапка -->
+    <header>
+        <h1><a href="#">Путешествуй просто</a></h1>
+        <nav>
+            <span>8-823-122-45-23</span>
+        </nav>
+    </header>
+
+    <!-- слоган и кнопка -->
+    <section class="hero">
+        <div class="background-image" style="background-image: url(img/hero.jpg);"></div>
+        <h1>С нами путешествовать просто</h1>
+        <h2>Мы обо всем позаботились - отдыхайте!</h2>
+        <a href="#" class="btn">подобрать тур</a>
+    </section>
+
+    <!-- особенности горящих туров -->
+    <section class="review">
+        <h2 class="title"> Особенности горящих туров</h2>
+        <p class="author"> - Низкая цена</p>
+        <p class="quote">Не все туристы имеют возможность заранее спланировать поездку. Иногда решение об отпуске принимается спонтанно, и времени на подготовку путешествия попросту не остается.</p>
+        <p class="author"> - Возможность отправиться в поездку немедленно</p>
+        <p class="quote">Между покупкой турпакета и непосредственным путешествием проходит совсем мало времени. Таким образом, туристу не приходится томиться в ожидании поездки, а можно наслаждаться отдыхом и новыми впечатлениями практически сразу.</p>
+        <p class="author"> - Отсутствие возможности выбора</p>
+        <p class="quote">Определенного типа отеля, даты и времени вылета самолета, а также количества дней, которые можно будет провести на отдыхе в другой стране. Это связано с тем, что предлагаемый горящий тур уже предварительно скомплектован туроператором и не подлежит изменению.</p>
+    </section>
+    
+    <!-- направления\фильтр -->
+    <section class="product">
+        <h2 class="title">Горящие туры по направлениям</h2>
+        <div class="ff-container">
+            <input type="radio" name="radio" id="all" class="ff-all" checked>
+            <label for="all">Все направления</label>
+            <input type="radio" name="radio" id="rus" class="ff-rus" checked>
+            <label for="rus">Россия</label>
+            <input type="radio" name="radio" id="ind" class="ff-ind" checked>
+            <label for="ind">Индонезия</label>
+            <input type="radio" name="radio" id="kit" class="ff-kit" checked>
+            <label for="kit">Китай</label>
+            <input type="radio" name="radio" id="viet" class="ff-viet" checked>
+            <label for="viet">Вьетнам</label>
+
+            <ul class="grid ff-item">
+                <li class="item-rus">
+                    <img src="img/p1.jpg" alt="Россия">
+                    <h3>Адлер</h3>
+                    <h4>28600 руб.</h4>
+                    <p>Россия</p>
+                </li>
+                <li class="item-rus">
+                    <img src="img/p1.jpg" alt="Россия">
+                    <h3>Белокуриха</h3>
+                    <h4>58750 руб.</h4>
+                    <p>Россия</p>
+                </li>
+                <li class="item-ind">
+                    <img src="img/p2.jpg" alt="Индонезия">
+                    <h3>Бали</h3>
+                    <h4>88600 руб.</h4>
+                    <p>Индонезия</p>
+                </li>
+                <li class="item-ind">
+                    <img src="img/p2.jpg" alt="Индонезия">
+                    <h3>Кута</h3>
+                    <h4>81666 руб.</h4>
+                    <p>Индонезия</p>
+                </li>
+                <li class="item-kit">
+                    <img src="img/p3.jpg" alt="Китай">
+                    <h3>Санья</h3>
+                    <h4>38600 руб.</h4>
+                    <p>Китай</p>
+                </li>
+                <li class="item-kit">
+                    <img src="img/p3.jpg" alt="Китай">
+                    <h3>О. Санья</h3>
+                    <h4>48750 руб.</h4>
+                    <p>Китай</p>
+                </li>
+                <li class="item-viet">
+                    <img src="img/p4.jpg" alt="Вьетнам">
+                    <h3>Нянчанг</h3>
+                    <h4>32600 руб.</h4>
+                    <p>Вьетнам</p>
+                </li>
+                <li class="item-viet">
+                    <img src="img/p4.jpg" alt="Вьетнам">
+                    <h3>Нянчанг</h3>
+                    <h4>42800  руб.</h4>
+                    <p>Вьетнам</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- консультанты -->
+    <section class="manager">
+        <h2 class="title">Наши консультанты</h2>
+        <p>У нас работают профессионалы с огромным опытом. Мы заботимся, о том, чтобы вы хорошо отдохнули.</p>
+        <ul class="grid">
+            <li>
+                <img src="img/manager.jpg" alt="консультант">
+                <p>Светлана Астахова - менеджер по туризму</p>
+            </li>
+            <li>
+                <img src="img/manager (2).jpg" alt="консультант">
+                <p>Мария Иванова - менеджер по туризму</p>
+            </li>
+            <li>
+                <img src="img/manager (3).jpg" alt="консультант">
+                <p>Олеся Михайлова - менеджер по туризму</p>
+            </li>
+        </ul>
+    </section>
+
+    <!-- преимущества -->
+    <section class="features">
+        <h2 class="title"> Наши преимущества</h2>
+        <p>Лучший онлайн поиск туров с вылетом из Томска.</p>
+        <ul class="grid">
+            <li>
+                <i class="fa fa-camera-retro"></i>
+                <p>Надёжность, гарантированная честным договором с туристами!</p>
+            </li>
+            <li>
+                <i class="fa fa-cubes"></i>
+                <p>Максимальные скидки по всем операторам. Огромный выбор туров.</p>
+            </li>
+            <li>
+                <i class="fa fa-newspaper-o"></i>
+                <p>Вся информация о клиенте конфиденциальна. Покупка авиабилетов в любую точку мира.</p>
+            </li>
+        </ul>
+    </section>
+
+    <!-- слайдер -->
+    <div class="slider">
+        <div class="item item-1">
+            <span>Отдыхали в Тайланде с 15.10.19г. От данной турфирмы. Отдых получился отличный, с погодой угадали, без дождей. СПАСИБО!!!!</span>
+        </div>
+        <div class="item item-2">
+            <span>Благодарны очень за организацию тура в Таиланд менеджеру Наталье. Информацию предоставила в полном объеме, доброжелательная, активная, оперативно были выполнены все наши пожелания.</span>
+        </div>
+        <div class="item item-3">
+            <span>Хочу выразить огромную благодарность Наталье. Спасибо огромное за наш прекрасный отпуск!!! Спасибо за выбор страны и отеля!!!Мы довольны)))</span>
+        </div>
+        <div class="item item-4">
+            <span>С 16 по 27 октября отдыхали в Таиланде, Паттайе, отеле "Амбассадор Сити". Выражаю огромную благодарность менеджеру Ольге Бельской за удачно подобранный тур: удобное время вылета, превосходный отель, чудесный пляж.</span>
+        </div>
+    </div>
+    <!-- о компании -->
+    <section class="contact">
+        <h2 class="title">Заявка на подбор тура</h2>
+        <p>Наша компания создана для Вашего комфорта. Мы сделали выбор и покупку тура максимально удобным для Вас. В нашем поиске можно найти путешествия от 80-ти туроператоров. Оплата туров происходит через защищенные каналы связи Сбербанка. Если Вам понадобится помощь специалиста в подборе тура, наши менеджеры всегда, с радостью подберут путешествие по Вашим запросам и будут с Вами на связи на протяжении всего отдыха. Покупая тур в нашей компании, Вы не платите никаких дополнительных комиссий и сборов, Вы бронируете тур по цене туроператора.</p>
+        <form action="#">
+            <input type="email" placeholder="Ведите адрес электронной почты" required>
+            <a href="#" class="btn">Подобрать тур</a>
+        </form>
+    </section>
+    <!-- footer -->
+    <footer> 
+        <ul>
+            <li><a href="#"><i class="fa fa-twitter-square"></i> </a></li>
+            <li><a href="#"><i class="fa fa-facebook-square"></i></a></li>
+            <li><a href="#"><i class="fa fa-snapchat-square"></i></a></li>
+            <li><a href="#"><i class="fa fa-pinterest-square"></i></a></li>
+            <li><a href="#"><i class="fa fa-github-square"></i></a></li>
+        </ul>
+        <p>Сайт разработал Иванов Иван</p>
+        <div class="buttonup">
+            <a href="#" title="Вверх"><img src="img/up.png" alt="Кнопка вверх"> </a>
+        </div>
+    </footer>
+</body>
+</html>

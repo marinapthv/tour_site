@@ -1,0 +1,327 @@
+/*стили для всего сайта*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    color: #2b2b2b;
+    font: normal 16px sans-serif;
+}
+ul, nav{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+    opacity: 0.9;
+}
+a:hover{
+    opacity: 1;
+}
+.btn{
+    background-color: #78c4fe;
+    border-radius: 4px;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 500;
+    padding: 20px;
+}
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 70px;
+}
+
+
+/*Шапка*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffffff;
+    width: 100%;
+    padding: 35px 100px 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+header h1{
+    font-family: 'Quicksand', sans-serif;
+}
+header nav{
+    display: flex;
+}
+
+
+/*Слоган*/
+.hero{
+    position: relative;
+    color: #ffffff;
+    text-align: center;
+    min-height: 100vh;
+    justify-content: center;
+}
+.hero .background-image{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-color: #bec167;
+    z-index: -1;
+}
+.hero .background-image::after{
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-color: #939393;
+    opacity: 0.5;
+    position: absolute;
+}
+.hero h1{
+    font: bold 50px 'Open Sans', sans-serif;
+    margin-bottom: 15px;
+}
+.hero h2{
+    font: normal 28px 'Open Sans', sans-serif;
+    margin-bottom: 25px;
+}
+
+
+/*Секция особенности туров*/
+.review{
+    background: #e3e3e3;
+}
+section h2.title{
+    color: rgb(34, 147, 178);
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 35px;
+    font: bold 32px 'Open Sans', sans-serif;
+}
+section p{
+    max-width: 1200px;
+    line-height: 2;
+    padding: 0 20px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+.author{
+    font-size: 28px;
+    color: rgb(34, 147, 178);
+    margin-bottom: 20px;    
+}
+.quote{
+    text-align: center;
+    width: 90%;
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    padding: 0;
+}
+
+
+/*фильтр*/
+.product h3{
+    text-align: center;
+    line-height: 2;
+    color: rgb(34, 147, 178);
+    font-size: 20px;
+}
+.product h4{
+    text-align: center;
+    line-height: 2;
+    color: #2b2b2b;
+    font-size: 18px;
+}
+ul.grid{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.product .ff-item{
+    background-color: #fff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.ff-container label{
+    min-height: 50px;
+    cursor: pointer;
+    color: #2b2b2b;
+    font-size: 24px;
+    padding: 0 20px 30px 20px;
+}
+.ff-item{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+.ff-container input{
+    display: none;
+}
+.ff-item li{
+    width: 0;
+    transform: scale(0,0);
+}
+.ff-item li img{
+    max-width: 100%;
+    padding: 0 20px;
+}
+.ff-container input.ff-all:checked ~ .ff-item li{
+    min-width: 350px;
+    transform: scale(1,1);
+    transition: transform 0.3s linear;
+}
+.ff-container input.ff-rus:checked ~ .ff-item .item-rus,
+.ff-container input.ff-ind:checked ~ .ff-item .item-ind,
+.ff-container input.ff-kit:checked ~ .ff-item .item-kit,
+.ff-container input.ff-viet:checked ~ .ff-item .item-viet{
+    transition: transform 0.4s linear, width 0s linear 0.3s;
+    animation: Up 0.3s linear 0.4s forwards;
+}
+.ff-container input.ff-rus:checked ~ .ff-item li:not(.item-rus),
+.ff-container input.ff-ind:checked ~ .ff-item li:not(.item-ind),
+.ff-container input.ff-kit:checked ~ .ff-item li:not(.item-kit),
+.ff-container input.ff-viet:checked ~ .ff-item  li:not(.item-viet){
+    animation: Down 0.4s linear forwards;
+}
+@keyframes Up{
+    50%{min-width: 300px; transform: scale(0,0);}
+    100%{min-width: 300px; transform: scale(1,1);}
+}
+@keyframes Down {
+    0%{min-width: 300px; transform: scale(1,1);}
+    90%{min-width: 300px; transform: scale(0,0);}
+    100%{min-width: 300px; transform: scale(0,0);}
+}
+
+
+/*консультанты*/
+.manager{
+    background-color: #e3e3e3;
+}
+.manager li img{
+    margin: 2em;
+}
+
+
+/*преимущества*/
+.features{
+    background: #fff;
+}
+.features .grid li{
+    padding: 0 30px;
+    text-align: center;
+    flex-basis: 33%;
+}
+.features .grid li i{
+    font-size: 50px;
+    color: rgb(34, 147, 178);
+    margin-bottom: 25px;
+}
+
+
+/*слайдер*/
+.slider{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    background: #424242;
+    color: #fff;
+    padding: 0 20px;
+    flex-basis: 25%;
+    transition: all 0.2s;
+}
+.item:hover{
+    flex-basis: 85%;
+}
+.item-1, .item-3{
+    background: #676767;
+}
+.item-2, .item-4{
+    background: rgb(34, 147, 178);
+}
+span{
+    font: 16px 'Open Sans', sans-serif;
+}
+
+
+/*о компании*/
+.contact{
+    background-color: #e3e3e3;
+}
+.contact form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 800px;
+    width: 80%;
+}
+.contact form input{
+    color: #2b2b2b;
+    font-size: 18px;
+    margin-right: 30px;
+    padding: 15px;
+    flex: 1;
+}
+.contact form .btn{
+    padding: 18px 42px;
+}
+
+/*футер*/
+footer{
+    background-color: #2b2b2b;
+    color: #fff;
+    padding: 60px 0;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+}
+footer ul{
+    display: flex;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+footer ul li{
+    margin: 0 40px;
+}
+footer ul li:first-child{
+    margin-left: 0;
+}
+footer ul li:last-child{
+    margin-right: 0;
+}
+footer p{
+    text-transform: uppercase;
+    font-size: 14px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+footer p a {
+    color: #fff;
+}
+.buttonup{
+    position: fixed;
+    bottom: 20px;
+    left: 94vw;
+}
